@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "e8ZVw82x/iGmy6zYCW+vRUsQSqtASqjqbkAFWHrm13aQkH+Vq8ZDybL4vGa083khytMJ7mDh6SogjGKqmIOM2Q==",
+  "success": true,
+  "projectFilePath": "/home/vutv/workspace/line/src/Line.Common.Http/Line.Common.Http.csproj",
+  "expectedPackageFiles": [
+    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget/microsoft.extensions.configuration/8.0.0/microsoft.extensions.configuration.8.0.0.nupkg.sha512",
+    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget/microsoft.extensions.configuration.abstractions/8.0.0/microsoft.extensions.configuration.abstractions.8.0.0.nupkg.sha512",
+    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget/microsoft.extensions.configuration.binder/8.0.0/microsoft.extensions.configuration.binder.8.0.0.nupkg.sha512",
+    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget/microsoft.extensions.dependencyinjection/8.0.0/microsoft.extensions.dependencyinjection.8.0.0.nupkg.sha512",
+    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget/microsoft.extensions.diagnostics/8.0.0/microsoft.extensions.diagnostics.8.0.0.nupkg.sha512",
+    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget/microsoft.extensions.diagnostics.abstractions/8.0.0/microsoft.extensions.diagnostics.abstractions.8.0.0.nupkg.sha512",
+    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget/microsoft.extensions.http/8.0.0/microsoft.extensions.http.8.0.0.nupkg.sha512",
+    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget/microsoft.extensions.logging/8.0.0/microsoft.extensions.logging.8.0.0.nupkg.sha512",
+    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget/microsoft.extensions.options/8.0.0/microsoft.extensions.options.8.0.0.nupkg.sha512",
+    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget/microsoft.extensions.options.configurationextensions/8.0.0/microsoft.extensions.options.configurationextensions.8.0.0.nupkg.sha512",
+    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget/microsoft.extensions.primitives/8.0.0/microsoft.extensions.primitives.8.0.0.nupkg.sha512",
+    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget/system.diagnostics.diagnosticsource/8.0.0/system.diagnostics.diagnosticsource.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

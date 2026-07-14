@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.user
+tools/.venv/
+appsettings.*.local.json
+_site/
+node_modules/
+
+# CodeGraph local index
+.codegraph/
+.codegraph-*/
+
+platform-repos.local.json
+legacy-repos.local.json

@@ -1,0 +1,281 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/vutv/workspace/line/tests/Line.App.Tests/Line.App.Tests.csproj": {}
+  },
+  "projects": {
+    "/home/vutv/workspace/line/src/Line.App/Line.App.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/vutv/workspace/line/src/Line.App/Line.App.csproj",
+        "projectName": "Line.App",
+        "projectPath": "/home/vutv/workspace/line/src/Line.App/Line.App.csproj",
+        "packagesPath": "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget",
+        "outputPath": "/home/vutv/workspace/line/src/Line.App/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/vutv/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/vutv/workspace/line/src/Line.Common.Http/Line.Common.Http.csproj": {
+                "projectPath": "/home/vutv/workspace/line/src/Line.Common.Http/Line.Common.Http.csproj"
+              },
+              "/home/vutv/workspace/line/src/Line.Contracts/Line.Contracts.csproj": {
+                "projectPath": "/home/vutv/workspace/line/src/Line.Contracts/Line.Contracts.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.128/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/vutv/workspace/line/src/Line.Common.Http/Line.Common.Http.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/vutv/workspace/line/src/Line.Common.Http/Line.Common.Http.csproj",
+        "projectName": "Line.Common.Http",
+        "projectPath": "/home/vutv/workspace/line/src/Line.Common.Http/Line.Common.Http.csproj",
+        "packagesPath": "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget",
+        "outputPath": "/home/vutv/workspace/line/src/Line.Common.Http/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/vutv/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Binder": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.128/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/vutv/workspace/line/src/Line.Contracts/Line.Contracts.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/vutv/workspace/line/src/Line.Contracts/Line.Contracts.csproj",
+        "projectName": "Line.Contracts",
+        "projectPath": "/home/vutv/workspace/line/src/Line.Contracts/Line.Contracts.csproj",
+        "packagesPath": "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget",
+        "outputPath": "/home/vutv/workspace/line/src/Line.Contracts/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/vutv/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.128/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/vutv/workspace/line/tests/Line.App.Tests/Line.App.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/vutv/workspace/line/tests/Line.App.Tests/Line.App.Tests.csproj",
+        "projectName": "Line.App.Tests",
+        "projectPath": "/home/vutv/workspace/line/tests/Line.App.Tests/Line.App.Tests.csproj",
+        "packagesPath": "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget",
+        "outputPath": "/home/vutv/workspace/line/tests/Line.App.Tests/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/vutv/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/vutv/workspace/line/src/Line.App/Line.App.csproj": {
+                "projectPath": "/home/vutv/workspace/line/src/Line.App/Line.App.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.8.0, )"
+            },
+            "YamlDotNet": {
+              "target": "Package",
+              "version": "[16.3.0, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.5.3, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[2.5.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.128/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

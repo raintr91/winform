@@ -1,0 +1,11 @@
+/home/vutv/workspace/line/src/Line.Contracts/bin/Debug/net8.0/Line.Contracts.deps.json
+/home/vutv/workspace/line/src/Line.Contracts/bin/Debug/net8.0/Line.Contracts.dll
+/home/vutv/workspace/line/src/Line.Contracts/bin/Debug/net8.0/Line.Contracts.pdb
+/home/vutv/workspace/line/src/Line.Contracts/obj/Debug/net8.0/Line.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/home/vutv/workspace/line/src/Line.Contracts/obj/Debug/net8.0/Line.Contracts.AssemblyInfoInputs.cache
+/home/vutv/workspace/line/src/Line.Contracts/obj/Debug/net8.0/Line.Contracts.AssemblyInfo.cs
+/home/vutv/workspace/line/src/Line.Contracts/obj/Debug/net8.0/Line.Contracts.csproj.CoreCompileInputs.cache
+/home/vutv/workspace/line/src/Line.Contracts/obj/Debug/net8.0/Line.Contracts.dll
+/home/vutv/workspace/line/src/Line.Contracts/obj/Debug/net8.0/refint/Line.Contracts.dll
+/home/vutv/workspace/line/src/Line.Contracts/obj/Debug/net8.0/Line.Contracts.pdb
+/home/vutv/workspace/line/src/Line.Contracts/obj/Debug/net8.0/ref/Line.Contracts.dll

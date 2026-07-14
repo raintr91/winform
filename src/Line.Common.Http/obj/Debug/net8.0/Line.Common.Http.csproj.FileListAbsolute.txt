@@ -1,0 +1,12 @@
+/home/vutv/workspace/line/src/Line.Common.Http/bin/Debug/net8.0/Line.Common.Http.deps.json
+/home/vutv/workspace/line/src/Line.Common.Http/bin/Debug/net8.0/Line.Common.Http.dll
+/home/vutv/workspace/line/src/Line.Common.Http/bin/Debug/net8.0/Line.Common.Http.pdb
+/home/vutv/workspace/line/src/Line.Common.Http/obj/Debug/net8.0/Line.Common.Http.csproj.AssemblyReference.cache
+/home/vutv/workspace/line/src/Line.Common.Http/obj/Debug/net8.0/Line.Common.Http.GeneratedMSBuildEditorConfig.editorconfig
+/home/vutv/workspace/line/src/Line.Common.Http/obj/Debug/net8.0/Line.Common.Http.AssemblyInfoInputs.cache
+/home/vutv/workspace/line/src/Line.Common.Http/obj/Debug/net8.0/Line.Common.Http.AssemblyInfo.cs
+/home/vutv/workspace/line/src/Line.Common.Http/obj/Debug/net8.0/Line.Common.Http.csproj.CoreCompileInputs.cache
+/home/vutv/workspace/line/src/Line.Common.Http/obj/Debug/net8.0/Line.Common.Http.dll
+/home/vutv/workspace/line/src/Line.Common.Http/obj/Debug/net8.0/refint/Line.Common.Http.dll
+/home/vutv/workspace/line/src/Line.Common.Http/obj/Debug/net8.0/Line.Common.Http.pdb
+/home/vutv/workspace/line/src/Line.Common.Http/obj/Debug/net8.0/ref/Line.Common.Http.dll

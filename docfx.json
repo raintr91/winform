@@ -1,0 +1,18 @@
+{
+  "build": {
+    "content": [
+      {
+        "files": [ "**/*.md" ],
+        "src": "docs",
+        "exclude": [ "features/yaml/**", "templates/**" ]
+      }
+    ],
+    "resource": [],
+    "dest": "_site",
+    "globalMetadata": {
+      "_appTitle": "Line Docs",
+      "_enableSearch": true
+    },
+    "markdownEngineName": "markdig"
+  }
+}

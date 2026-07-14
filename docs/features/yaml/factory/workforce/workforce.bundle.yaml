@@ -1,0 +1,66 @@
+schema: portal-feature-bundle/v1
+id: factory-workforce-check-in
+title: Workforce Check-In
+status: wire
+owner: line-team
+summary: Kiosk check-in — POST /workforce/check-in
+specOrigin: requirement
+
+grillStatus:
+  bqaFacts: pending
+  bqaOpen: pending
+  dev: pending
+  full: not_required
+
+contractRef:
+  portalIrSpec: ~/workspace/portal/docs/features/yaml/factory/workforce/ir/spec.yaml
+
+spec:
+  clients:
+    line:
+      profile: kiosk
+      screens:
+        - id: check-in
+          route: workforce/check-in
+          automationIds:
+            page: workforce-check-in-page
+            badge-input: workforce-badge-input
+            submit-btn: workforce-check-in-btn
+            status: workforce-check-in-status
+            employee: workforce-check-in-employee
+      devices:
+        - badgeReader
+      api:
+        endpoints:
+          checkIn:
+            method: POST
+            path: /workforce/check-in
+
+gen:
+  codegen:
+    profile: kiosk
+    entity: workforce
+    module: factory
+
+legacy:
+  legacyRef: null
+  behaviors: []
+  fields: []
+  ui: []
+  evidence: []
+  refs: {}
+
+design:
+  inherits: null
+  shell:
+    tag: "#shell: KioskCheckIn"
+  patterns: []
+  zones: []
+  behavior: {}
+  actions: []
+
+review:
+  summary: Line pilot — badge check-in via fast
+  layoutNotes: []
+
+openQuestions: []
