@@ -2,15 +2,19 @@
 
 ## Code lane
 
-Skills: `/prototype` · `/grill-prototype` · `/platform-base` · `/platform-mark` · `/wire` · `/test` · `/unit` · `/model` (+ grill-*)  
-BE/fullstack: thêm `/api` · `/grill-api`.
+Skills: `/prototype` · `/grill-prototype` · `/wire` · `/unit` · `/grill-unit` · `/platform-base` · `/platform-mark`
 
-Gen / gaps: **Artifactgraph MCP** + `pnpm portal:gen --id` / `testcase:gen` / `unit-gen`.
+Generation owner: **Codegenkit** (`dotnet-line`).
 
-## Rules load
+```bash
+codegenkit init --type=fe --adapter=dotnet-line --yes
+codegenkit gen:dry --adapter=dotnet-line -- --spec <path>
+codegenkit gen --adapter=dotnet-line -- --spec <path>
+# Compatibility shim:
+./codegen/runners/generate dry --spec <path>
+./codegen/runners/generate write --spec <path>
+```
 
-| Always | Theo file / slash |
-|--------|-------------------|
-| `platform-ai.mdc` | `platform-invariants` · contract-naming · base-ui/e2e/data · size/split/import · design-vocab · team-flow-prototype/unit/e2e/wire/model · codegraph |
+Pilot profile only: `kiosk-check-in`. Requires .NET 8 SDK.
 
-SSOT harness: `.cursor/` tại repo này.
+SSOT harness: `.cursor/` at this repository (managed subset from Codegenkit).
