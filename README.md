@@ -1,6 +1,6 @@
-# line-base — Factory AI shop-floor client
+# line-base — shop-floor client
 
-WinForms/kiosk client gọi **fast-api-base** — đối xứng `portal-base` + `/wire`.
+WinForms/kiosk client — đối xứng portal + `/wire`.
 
 ## Stack
 
@@ -17,12 +17,11 @@ WinForms/kiosk client gọi **fast-api-base** — đối xứng `portal-base` + 
 ## Quick start
 
 ```bash
-# Mock lane (/line-prototype)
 cd ~/workspace/line
 dotnet run --project src/Line.App
 # Press Enter at prompt
 
-# Wire lane (/line-wire) — fast :4000 running
+# Wire — API :4000 running
 FastApi__UseMock=false dotnet run --project src/Line.App
 ```
 
@@ -32,17 +31,7 @@ FastApi__UseMock=false dotnet run --project src/Line.App
 dotnet test
 ```
 
-## AI workflow
+## AI harness (code lane)
 
-| Command | Skill |
-|---------|-------|
-| `/line-base` | `.cursor/skills/line-base/SKILL.md` |
-| `/line-spec` | `line-spec` |
-| `/line-prototype` | `line-prototype` |
-| `/line-wire` | `line-wire` |
-
-Docs: `docs/operational/LINE-CLIENT-STRUCTURE.md` · `LINE-PHASE-DIAGRAM.md`
-
-## Note (WinForms)
-
-Linux dev dùng **console kiosk host** cùng ViewModel/Service. Production Windows kiosk → WinForms shell (cùng layer map).
+Skills: `.cursor/skills/` · rules/extracts: `.cursor/`.  
+SSOT harness = `.cursor/` tại repo này. Giữ `codegen/` tại repo.

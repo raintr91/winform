@@ -4,24 +4,47 @@
     "core": [
       ".cursor/extracts/core/agent-discipline.md"
     ],
-    "flow-trace": [
+    "test": [
       ".cursor/extracts/core/agent-discipline.md",
-      ".cursor/extracts/legacy/project-config.md",
-      ".cursor/extracts/flow-trace.md"
+      ".cursor/extracts/test/readiness.md",
+      ".cursor/extracts/verify-gate.md"
     ],
-    "legacy-spec": [
+    "grill-test": [
+      ".cursor/extracts/core/agent-discipline.md",
+      ".cursor/extracts/test/readiness.md",
+      ".cursor/extracts/verify-gate.md"
+    ],
+    "unit": [
+      ".cursor/extracts/core/agent-discipline.md",
+      ".cursor/extracts/portal-unit-workflow.md",
+      ".cursor/extracts/portal-unit-test-tags.md",
+      ".cursor/extracts/portal-unit-test-common.md",
+      ".cursor/extracts/verify-gate.md"
+    ],
+    "grill-unit": [
+      ".cursor/extracts/core/agent-discipline.md",
+      ".cursor/extracts/portal-unit-workflow.md",
+      ".cursor/extracts/verify-gate.md"
+    ],
+    "model": [
+      ".cursor/extracts/core/agent-discipline.md",
+      ".cursor/extracts/legacy/project-config.md"
+    ],
+    "api": [
       ".cursor/extracts/core/agent-discipline.md",
       ".cursor/extracts/legacy/project-config.md",
-      ".cursor/extracts/legacy/legacy-api-migration.md",
-      ".cursor/extracts/legacy/evidence.md",
-      ".cursor/extracts/legacy/parity.md",
-      ".cursor/extracts/artifactgraph-phase-hooks.md",
-      ".cursor/extracts/spec/split.md",
-      ".cursor/extracts/legacy-trace.md"
+      ".cursor/extracts/verify-gate.md"
+    ],
+    "wire": [
+      ".cursor/extracts/core/agent-discipline.md",
+      ".cursor/extracts/legacy/project-config.md",
+      ".cursor/extracts/verify-gate.md",
+      ".cursor/extracts/wire/integration.md"
+    ],
+    "grill-api": [
+      ".cursor/extracts/core/agent-discipline.md"
     ],
     "platform-ai": [
-      ".cursor/extracts/feature-artifact.md",
-      ".cursor/extracts/artifact-graph.md",
       ".cursor/extracts/extract-registry.json"
     ],
     "platform-mark": [
@@ -31,13 +54,16 @@
       ".cursor/extracts/platform-design-registry.md",
       ".cursor/extracts/codegen/tags.md"
     ],
-    "update-spec-legacy": [
+    "prototype": [
       ".cursor/extracts/core/agent-discipline.md",
-      ".cursor/extracts/legacy/project-config.md",
-      ".cursor/extracts/legacy/legacy-api-migration.md",
-      ".cursor/extracts/legacy/evidence.md",
-      ".cursor/extracts/legacy-trace.md",
-      ".cursor/extracts/spec-update-delta.md"
+      ".cursor/extracts/codegen/tags.md",
+      ".cursor/extracts/legacy/project-config.md"
+    ],
+    "grill-prototype": [
+      ".cursor/extracts/core/agent-discipline.md",
+      ".cursor/extracts/platform-mark-detect.md",
+      ".cursor/extracts/test/readiness.md",
+      ".cursor/extracts/verify-gate.md"
     ]
   }
 }
