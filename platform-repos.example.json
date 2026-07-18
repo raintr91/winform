@@ -25,7 +25,7 @@
           "grill-unit"
         ],
         "adapter": "dotnet-line",
-        "note": ".NET Line WinForms FE — current repository only"
+        "note": ".NET Line WinForms FE \u2014 current repository only"
       }
     }
   },
@@ -46,7 +46,8 @@
       "repo": "line",
       "skill": "platform-ai",
       "description": "Base .NET Line (WinForms client)",
-      "write": true
+      "write": true,
+      "url": "https://github.com/raintr91/winform"
     }
   }
 }

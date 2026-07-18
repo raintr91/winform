@@ -45,6 +45,7 @@
       "role": "client",
       "stack": "dotnet-line",
       "repo": "line",
+      "url": "https://github.com/raintr91/winform",
       "skill": "platform-ai",
       "description": "Base .NET Line (WinForms client)",
       "write": true
