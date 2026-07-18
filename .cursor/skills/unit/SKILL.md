@@ -1,37 +1,31 @@
 ---
 name: unit
-extractBundle: unit
-description: /unit — Vitest unit tests via portal:unit-gen.
+description: /unit — unit test generation from codegen manifests via Codegenkit.
 disable-model-invocation: true
 ---
 
-# /unit — Portal Vitest (dev lane)
+# /unit
 
-Diagram: `base-docs/platform/toolchain/UNIT-PHASE-DIAGRAM.md`  
-Hub: `base-docs/platform/toolchain/PORTAL-CODEGEN.md`
+**Owner:** Codegenkit (`--type=fe`)
 
-**Extracts:** `extractBundle: unit` → `.cursor/extracts/portal-unit-workflow.md`
+```bash
+codegenkit unit-gen:dry --adapter=nuxt4 --docs-root=/path/to/docs-hub -- --id W-AD-AUTH-001
+codegenkit unit-gen --adapter=nuxt4 --docs-root=/path/to/docs-hub -- --id W-AD-AUTH-001
+codegenkit unit-registry --adapter=nuxt4
+```
 
-## Load policy
+Requires a prior codegen manifest under the docs-hub Code `generated/` folder.
 
-| Load | Do not load |
-|------|-------------|
-| `{function}/generated/unit.manifest.json` | `legacy/*`, E2E testcase YAML |
-| `{function}/generated/UNIT-HANDOFF.md` | Full `tests/unit/` inventory |
-| `{function}/ir/spec.yaml` — codegen, reqIds filter | `codegen/readiness` full doc |
-| Source files listed in manifest gap | `pages/`, `components/` |
+`dotnet-line` is not supported by these separate unit commands: its primary
+`gen` pass already bundles generated test source.
 
-## Workflow
+## Accelerators (optional)
 
-0. **Artifactgraph:** `analyze` / `gaps` on `ir/spec.yaml`; `artifactgraph_gen` `unitGen` hoặc `unitGenDry` khi MCP wired (else step 1).
-1. `pnpm portal:unit-gen --spec base-docs Code / `--id`` (fallback).
-2. Clear `needsUnit[]` per manifest.
-3. `pnpm exec vitest run <paths from manifest.written>`
-4. Pattern mới ổn → promote `registries/unit-test.registry.json` + `remember`.
+```text
+if ArtifactGraph available: recommend/check unit-gen allowlist
+else: run codegenkit unit-gen directly
+```
 
-**Do not read:** legacy-api-migration, design registry full scan.
-**Cloud:** chỉ khi pattern không có trong unit registry — dùng `cloudPromptSlice`, không dump registry.
-
-## Handoff
-
-→ `/grill-unit`
+Missing ArtifactGraph never blocks unit generation. Complete the direct,
+deterministic Codegenkit fallback first, then follow
+`.cursor/rules/codegenkit-optional-integrations.mdc` for once-per-run telemetry.
