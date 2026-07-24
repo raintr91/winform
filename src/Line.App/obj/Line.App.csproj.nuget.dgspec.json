@@ -10,7 +10,7 @@
         "projectUniqueName": "/home/vutv/workspace/line/src/Line.App/Line.App.csproj",
         "projectName": "Line.App",
         "projectPath": "/home/vutv/workspace/line/src/Line.App/Line.App.csproj",
-        "packagesPath": "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget",
+        "packagesPath": "/tmp/cursor-sandbox-cache/d8cc94d86981b376ae8831057259a101/nuget",
         "outputPath": "/home/vutv/workspace/line/src/Line.App/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
@@ -70,7 +70,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.128/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.129/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
@@ -80,7 +80,7 @@
         "projectUniqueName": "/home/vutv/workspace/line/src/Line.Common.Http/Line.Common.Http.csproj",
         "projectName": "Line.Common.Http",
         "projectPath": "/home/vutv/workspace/line/src/Line.Common.Http/Line.Common.Http.csproj",
-        "packagesPath": "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget",
+        "packagesPath": "/tmp/cursor-sandbox-cache/d8cc94d86981b376ae8831057259a101/nuget",
         "outputPath": "/home/vutv/workspace/line/src/Line.Common.Http/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
@@ -145,7 +145,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.128/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.129/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
@@ -155,7 +155,7 @@
         "projectUniqueName": "/home/vutv/workspace/line/src/Line.Contracts/Line.Contracts.csproj",
         "projectName": "Line.Contracts",
         "projectPath": "/home/vutv/workspace/line/src/Line.Contracts/Line.Contracts.csproj",
-        "packagesPath": "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget",
+        "packagesPath": "/tmp/cursor-sandbox-cache/d8cc94d86981b376ae8831057259a101/nuget",
         "outputPath": "/home/vutv/workspace/line/src/Line.Contracts/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
@@ -198,7 +198,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.128/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.129/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
