@@ -41,13 +41,20 @@ Lane bootstrap: **Platform DNA** (`--type=fe --adapter=dotnet-line`).
 ```bash
 platform-dna init --type=fe --adapter=dotnet-line --yes
 codegenkit init --type=fe --adapter=dotnet-line --yes
+codegenkit registry --adapter=dotnet-line
 codegenkit gen:dry --adapter=dotnet-line -- --spec <path>
 codegenkit gen --adapter=dotnet-line -- --spec <path>
-# Compatibility shim:
-./codegen/runners/generate dry --spec <path>
-./codegen/runners/generate write --spec <path>
 ```
 
 Pilot profile only: `kiosk-check-in`. Requires .NET 8 SDK.
 
-SSOT harness: `.cursor/` at this repository (Platform DNA + Codegenkit + Processkit). Giữ `codegen/` tại repo.
+Product checkouts do **not** keep a root `codegen/` tree — the engine lives in
+the Codegenkit package (`adapters/dotnet-line`). Harness SSOT: `.cursor/` from
+Platform DNA + Codegenkit + Processkit init (do not hand-maintain ignore blocks).
+
+## Scripts
+
+| Script | Purpose |
+|--------|---------|
+| `scripts/smoke-wire.sh` | Manual smoke against FastAPI `:4000` check-in |
+| `scripts/contract-sync` | Contract sync via `tools/contract_sync` (not Codegenkit) |

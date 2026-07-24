@@ -7286,7 +7286,7 @@
     ]
   },
   "packageFolders": {
-    "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget": {}
+    "/tmp/cursor-sandbox-cache/d8cc94d86981b376ae8831057259a101/nuget": {}
   },
   "project": {
     "version": "1.0.0",
@@ -7294,7 +7294,7 @@
       "projectUniqueName": "/home/vutv/workspace/line/tests/Line.App.Tests/Line.App.Tests.csproj",
       "projectName": "Line.App.Tests",
       "projectPath": "/home/vutv/workspace/line/tests/Line.App.Tests/Line.App.Tests.csproj",
-      "packagesPath": "/tmp/cursor-sandbox-cache/f1457a5fd2f59535e77ed493d78eae82/nuget",
+      "packagesPath": "/tmp/cursor-sandbox-cache/d8cc94d86981b376ae8831057259a101/nuget",
       "outputPath": "/home/vutv/workspace/line/tests/Line.App.Tests/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
@@ -7359,7 +7359,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.128/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.129/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
